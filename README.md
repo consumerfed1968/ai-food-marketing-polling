@@ -7,8 +7,8 @@ The margin of error for this poll is +/- 2.78%.
 
 ## File Description
     1. AI Agents Press Release/: Folder containing POLL RESULTS: VOTERS DON’T TRUST AGENTIC AI press release and code to reproduce data visualizations.
-    2. Codebook.pdf: Details how answers to polling questions and profile items are coded numerically.
-    3. Data/: Results of poll as .csv files with values coded either categorically (as strings) or numerically.
+    2. Data/: Results of poll as .csv files with values coded either categorically (as strings) or numerically.
+    3. Codebook.pdf: Details how answers to polling questions and profile items are coded numerically.
     4. YouGov Background Information for Clients: Document detailing YouGov panel and survey methodology.
     5. YouGov_SR_Core Profile Items_USandCA_2026: Document detailing profile items (question wording and possible answers) appended to polling questions by YouGov.
 
