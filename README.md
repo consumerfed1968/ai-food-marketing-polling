@@ -1,2 +1,16 @@
 # ai-food-marketing-polling
-Data, codebook, and results from nationally representative poll of 1,500 registered voters on food marketing and artificial intelligence conducted by Consumer Federation of America and YouGov in November 2026.
+The Consumer Federation of America (CFA) and YouGov conducted a nationally representative poll of 1,500 registered voters on various topics in artificial intelligence, food marketing, and their intersection from November 11-18th, 2026. This repository contains all materials (data, codebook, research products, and replication code in R) related to this poll.
+
+This work was generously funded by the Center of Science in the Public Interest (CSPI), as part of a larger project on food marketing and artificial intelligence.
+
+The margin of error for this poll is +/- 2.78%.
+
+## File Description
+    1. AI Agents Press Release/: Folder containing POLL RESULTS: VOTERS DON’T TRUST AGENTIC AI press release and code to reproduce data visualizations.
+    2. Codebook.pdf: Details how answers to polling questions and profile items are coded numerically.
+    3. Data/: Results of poll as .csv files with values coded either categorically (as strings) or numerically.
+    4. YouGov Background Information for Clients: Document detailing YouGov panel and survey methodology.
+    5. YouGov_SR_Core Profile Items_USandCA_2026: Document detailing profile items (question wording and possible answers) appended to polling questions by YouGov.
+
+## Contact
+For research and data inquiries, please reach out to Ethan Weiland, Research Associate, Consumer Federation of America (eweiland@consumerfed.org). For media inquiries, please reach out to Nicholas Rubando, Communications Director, Consumer Federation of America (nrubando@consumerfed.org).
